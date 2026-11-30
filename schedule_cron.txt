@@ -1,0 +1,8 @@
+# Linux / macOS - schedule with cron
+# 1. Make the script executable:   chmod +x /opt/db_health_check/health_check.py
+# 2. Edit crontab:                crontab -e
+# 3. Add this line to run every day at 07:00:
+
+0 7 * * * /usr/bin/python3 /opt/db_health_check/health_check.py >> /opt/db_health_check/cron.log 2>&1
+
+# Check:  crontab -l
